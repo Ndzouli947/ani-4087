@@ -1,0 +1,5 @@
+Le moment d'arrêt : L'observateur aurait dû arrêter l'essai à 150 secondes, dès l'apparition du premier signe noté : le silence. Il ne fallait pas attendre le deuxième signe, la pâleur, observé à 190 secondes.
+
+La cause probable : Le premier signe apparaît pendant le mouvement CONSTANTE, qui présente un risque FAIBLE. Cela ne signifie pas que ce mouvement est forcément la cause du malaise. Avant ce signe, la personne avait déjà subi 15 secondes de mouvement ACCELERE à risque FORT et 35 secondes de ROTATION à risque TRES_FORT, soit 50 secondes de conflit accumulé. Ce conflit antérieur a donc pu contribuer au malaise, dont le premier signe n'est apparu que plus tard.
+
+Les trois questions : 1) Qu'avez-vous ressenti pendant l'essai ? 2) À quel moment précis avez-vous commencé à ressentir une gêne ? 3) Quel mouvement vous a semblé le plus inconfortable ? La deuxième question donne la réponse la plus exploitable, car elle permet de repérer le moment d'apparition de la gêne et de le comparer au journal des mouvements.
