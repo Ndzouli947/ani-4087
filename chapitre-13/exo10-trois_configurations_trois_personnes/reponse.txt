@@ -1,0 +1,5 @@
+Les classements : Les trois personnes n'ont pas les mêmes préférences. Awa préfère continu, tandis que Bello et Chen préfèrent sauts. Les classements sont donc différents (IDENTIQUES NON). Cela montre que les préférences peuvent varier d'une personne à une autre. Cependant, trois personnes ne suffisent pas pour tirer une conclusion générale sur toutes les personnes.
+
+Le compromis : La configuration melange est seconde partout. Elle représente un compromis car elle est appréciée par tout le monde sans être la préférée de personne. Sa moyenne est de 6,3/10. Cela montre qu'une configuration peut satisfaire moyennement tout le monde sans satisfaire pleinement personne.
+
+L'ordre des essais : Les lignes PASSAGE donnent les moyennes selon la position des configurations dans les essais : 8,3/10 au premier passage, 6,3/10 au deuxième et 4/10 au troisième. On observe une diminution des notes au fil des essais. Cela peut montrer un effet de fatigue qui pénalise les dernières configurations testées. Pour éviter ce biais, il faut varier ou alterner l'ordre des essais entre les personnes, voire randomiser cet ordre.
