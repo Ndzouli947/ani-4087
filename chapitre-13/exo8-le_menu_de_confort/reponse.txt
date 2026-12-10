@@ -1,0 +1,13 @@
+Mes libellés :
+- Déplacement : « Choisissez si vous voulez avancer progressivement dans le monde virtuel ou apparaître directement à l'endroit choisi. »
+- Rotation : « Choisissez si vous préférez tourner par petits changements de direction ou tourner de façon continue. »
+- Angle de rotation : « Choisissez l'ampleur de chaque petit changement de direction : de 15 à 90 degrés. »
+- Vignettage et vitesse : « Choisissez si les bords de votre vision doivent s'assombrir pendant les déplacements, et à partir de quelle vitesse cet effet doit atteindre son maximum. »
+
+Le lecteur :
+**Le lecteur :**
+
+Après avoir lu les différents libellés, la personne a compris qu'elle pouvait choisir sa manière de se déplacer et de tourner dans l'environnement virtuel. Elle a également compris que l'assombrissement des bords de l'écran permettait de réduire les sensations de malaise pendant les déplacements. Les explications lui ont semblé globalement faciles à comprendre. Cependant, elle a trouvé que certains termes, comme « vignettage », pouvaient être difficiles à comprendre pour un débutant. Elle a donc proposé d'utiliser des expressions plus simples, comme « assombrissement des bords de la vision ».
+
+Pourquoi avant :
+Le menu doit être présenté avant l'entrée dans la salle parce qu'une personne sensible aux mouvements peut déjà ressentir un malaise lorsqu'elle se déplace en réalité virtuelle. Elle ne doit donc pas avoir à chercher les réglages une fois dans l'environnement virtuel. Les réglages sont préparés à l'avance et, si une option manque ou contient une valeur incorrecte, le programme applique un choix prudent par défaut. Cela permet de commencer l'expérience dans de meilleures conditions de confort.
