@@ -1,0 +1,12 @@
+**La carte du lieu :** Je choisirais l'ancrage MONDE pour une carte qu'on consulte de temps en temps.
+La carte reste à une position fixe dans l'environnement, même lorsque l'utilisateur se déplace ou tourne la tête.
+Il peut donc la retrouver facilement et la consulter lorsqu'il en a besoin.
+
+**Le corps :** À l'image 2, le panneau ancré au corps reste à la position (0, -400), car il suit la position de la tête sans suivre son orientation.
+La tête a tourné, mais le panneau n'a pas tourné avec elle.
+Il devient donc HORS du champ de vision. C'est ce qu'on recherche pour un outil attaché au corps : il ne doit pas pivoter à chaque mouvement de la tête.
+
+**La tête :** Le panneau ancré à la tête reste toujours VU parce qu'il tourne et se déplace avec l'orientation de la tête.
+Cependant, cela ne signifie pas qu'il est confortable à lire.
+Il accompagne tous les mouvements du regard et reste constamment devant les yeux, sans être indépendant de l'orientation de la tête.
+Cela peut gêner la lecture, fatiguer l'utilisateur et réduire son confort en réalité virtuelle.
