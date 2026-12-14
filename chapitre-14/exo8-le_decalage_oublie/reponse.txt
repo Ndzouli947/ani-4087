@@ -1,0 +1,13 @@
+::writing{variant="document" id="82416"}
+**Ce qu'on entend :** Aux images 4 à 6, l'auditeur SANS décalage reste artificiellement près de la position de départ.
+Il continue donc à percevoir la source à environ 3 mètres, alors que le visiteur a avancé de 4 mètres et a dépassé la source.
+À l'image 5, il entend la source à DROITE alors qu'elle devrait être à GAUCHE. À l'image 6, il l'entend à GAUCHE alors qu'elle devrait être à DROITE.
+Le décalage oublié donne donc une mauvaise perception de la distance et même du côté du son.
+
+**La correction :** Il faut ajouter le décalage du monde à la position de la tête pour obtenir la véritable position de l'auditeur : `long long avecX = hx + decalageX, avecZ = hz + decalageZ;`
+
+**Pourquoi personne ne le signale :** Cette erreur ne provoque ni plantage ni message d'erreur parce que le programme continue à recevoir des coordonnées valides et à effectuer des calculs mathématiquement corrects.
+Le problème est logique : l'auditeur utilise une mauvaise position.
+Le son est donc calculé normalement, mais depuis un emplacement incorrect.
+Seule une comparaison des résultats avec le déplacement réel permet de détecter cette erreur.
+:::
