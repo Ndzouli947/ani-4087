@@ -1,0 +1,10 @@
+La course : A l'instant 0, les deux personnes saisissent l'objet en meme temps, mais la personne 1 obtient l'objet.
+Son message arrive chez l'hote a 5 ms (0 + 5), celui de la personne 2 a 30 ms (0 + 30). L'hote traite les messages dans l'ordre d'arrivee : le PRENDRE de la 1 est vu en premier et il est ACCORDE, puis celui de la 2 trouve l'objet deja pris et il est REFUSE.
+La course est donc gagnee par la latence la plus faible, pas par celui qui a saisi le premier : ici les deux ont saisi a 0 ms, et c'est le reseau qui departage.
+
+L'arbitre : Si chacun decidait seul, des sa saisie, sans attendre l'hote, chaque personne verrait l'objet libre a l'instant 0 et se l'attribuerait aussitot.
+Il y aurait alors deux proprietaires a la fois : chacun croirait avoir gagne et deplacerait l'objet de son cote.
+Les deux mondes divergeraient et chaque personne verrait l'objet bouger a sa guise, sans jamais s'accorder avec l'autre. Un seul arbitre, l'hote, evite cela : il tranche dans un ordre unique que tout le monde accepte, et un seul proprietaire existe a chaque instant.
+
+L'injustice : La personne 2 lache l'objet a 200 ms, mais ce message met 30 ms a voyager : il n'arrive chez l'hote qu'a 230 ms. La personne 1 envoie son PRENDRE a 200 ms aussi, et il arrive a 205 ms (200 + 5), donc avant le lacher de la 2. A 205 ms, l'hote considere encore la personne 2 comme proprietaire, puisque son lacher est toujours en route : le PRENDRE de la 1 est REFUSE. La personne 1 a pourtant demande l'objet au moment ou la 2 le lachait, et elle le voit libre de son cote.
+L'hote ne juge que ce qu'il a recu, pas ce qui est encore en vol : seul l'ordre d'arrivee decide, et la latence de la 2 retarde son lacher, ce qui penalise la personne 1.
