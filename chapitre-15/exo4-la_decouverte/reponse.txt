@@ -1,0 +1,12 @@
+Le silence : Un hôte ne prévient pas forcément lorsqu'il quitte le réseau.
+Il peut être débranché ou perdre sa connexion sans envoyer de message de départ.
+On utilise donc l'âge de sa dernière balise pour déterminer s'il est toujours considéré comme présent.
+
+Le délai : B02 a envoyé sa dernière balise à 1400 ms et a été retiré à 4500 ms, soit 3100 ms après sa dernière balise.
+Ce délai dépasse T de 100 ms, car le retrait exige un âge strictement supérieur à 3000 ms.
+À 4400 ms, son âge était exactement égal à T : il était donc encore présent.
+
+Le diagnostic : Si aucun hôte n'apparaît, je commence par tester directement une adresse IP connue du réseau local, par exemple avec la commande ping.
+Je vérifie ainsi si l'hôte est joignable.
+Si le test échoue, je recherche d'abord un problème de connexion réseau.
+S'il réussit, je vérifie ensuite le code, notamment la lecture des événements, la comparaison des adresses et des codes, et la gestion des balises.
