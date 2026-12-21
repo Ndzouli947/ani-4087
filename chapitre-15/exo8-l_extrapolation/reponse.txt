@@ -1,0 +1,11 @@
+Avec la borne : Pendant la coupure, mon partenaire voit la personne continuer de marcher pendant 100 ms apres le dernier paquet, de 60 mm (a 50 ms) jusqu'a 180 mm (a 150 ms).
+Ensuite elle s'arrete net et reste immobile a 180 mm, de 150 ms jusqu'a 1000 ms.
+Au-dela de 1050 ms, le silence depasse le delai de disparition de 1000 ms : la personne n'est plus dessinee, elle est ABSENTE jusqu'a 2000 ms.
+Elle ne sort jamais de la salle.
+
+Sans la borne : Mon partenaire voit la personne glisser sans fin a 1,2 mm par milliseconde : 240 mm a 200 ms, 480 mm a 400 ms, 1200 mm a 1000 ms, puis 1920 mm a 1600 ms, toujours dans la salle.
+Elle sort de la salle (demi-largeur 2000 mm) un peu apres 1667 ms, quand la position depasse 2000 mm : elle est DEHORS a 1700 ms (2040 mm) et a 2000 ms (2400 mm), et traverse le mur.
+Ici le bilan est de 2 lignes dehors sans la borne contre 0 avec la borne.
+
+Plausible : Une tete arretee est plus acceptable qu'une tete qui glisse parce qu'une personne reelle qui s'immobilise dans la salle reste un comportement crédible : on ne depasse jamais une position que la personne a pu atteindre en 100 ms, alors qu'une tete qui glisse sans fin traverse les murs et ne ressemble a aucun mouvement humain ; la derniere vitesse connue n'est valable que brievement, car la personne a peut-etre deja tourne, freine ou s'est arretee.
+On finit par la retirer parce qu'un long silence signifie probablement que le partenaire est parti ou que sa connexion est coupee : au-dela du delai de 1000 ms, afficher une statue figee serait trompeur, et l'absence de paquets est le seul signal de depart.
