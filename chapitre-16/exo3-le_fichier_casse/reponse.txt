@@ -1,0 +1,10 @@
+La taille nulle : Le chargeur ignore tout élément dont une composante de la taille est négative ou nulle.
+Ce choix évite de charger des objets invisibles ou invalides, qui pourraient provoquer des erreurs d'affichage ou de manipulation dans le lieu.
+
+L'orientation : Le chargeur vérifie la longueur du quaternion.
+Si elle est inférieure à 0.000001, l'élément est ignoré, car une orientation nulle ne permet pas de définir une rotation valide.
+Si sa longueur est différente de 1 de plus de 0.001, les quatre composantes sont normalisées.
+Cela permet de corriger une orientation incorrecte sans perdre inutilement l'élément.
+
+La ligne tronquée : Le chargeur ignore toute ligne incomplète, contenant un nombre illisible ou un mauvais nombre de champs.
+Il ne charge pas silencieusement les données incomplètes, car cela pourrait créer un élément incorrect et provoquer des erreurs difficiles à détecter lors de l'utilisation du lieu.
