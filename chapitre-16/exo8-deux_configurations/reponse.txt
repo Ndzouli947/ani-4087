@@ -1,0 +1,5 @@
+Ce que j'ai mesuré : En configuration de mise au point, la taille de mon application est de 32 Ko et son temps de démarrage est de 10 ms. En configuration livrable, sa taille est de 84 Ko et son temps de démarrage est de 15 ms. Pour mesurer le démarrage, j'ai lancé l'application plusieurs fois, mesuré le temps entre son lancement et son ouverture complète, puis calculé une moyenne en écartant le premier lancement, souvent plus lent.
+
+Les fausses alertes : Si je n'avais mesuré qu'en configuration de mise au point, j'aurais considéré la scène 2 comme un véritable problème à optimiser, car son temps d'image dépasse le budget de 90 images par seconde. Pourtant, en configuration livrable, cette scène respecte le budget. Le travail d'optimisation aurait donc été inutile.
+
+On mesure ce qu'on livre : Désormais, je mesurerai principalement mon application en configuration livrable, car c'est cette version qui sera réellement distribuée et utilisée. Elle représente les performances réelles attendues par les utilisateurs et permet d'éviter les optimisations inutiles.
