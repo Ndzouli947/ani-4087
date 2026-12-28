@@ -1,0 +1,10 @@
+Date de création : [28 déc. 2026]
+
+Empreinte : SHA-256 [4B:20:3E:02:89:F7:6E:06:89:A2:9D:45:5D:02:E7:E9:52:A6:AB:83:33:8F:75:E0:DB:C9:48:77:C7:1C:F3:60]
+
+Les trois copies :
+1) sur mon ordinateur, dans un dossier « cles » situé hors du dépôt de code ;
+2) sur une clé USB, conservée à part de l'ordinateur ;
+3) dans un espace de stockage en ligne privé.
+
+Le mot de passe : il est rangé dans un gestionnaire de mots de passe, séparé des trois copies de la clé.
